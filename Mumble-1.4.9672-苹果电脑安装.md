@@ -35,8 +35,34 @@ https://drive.google.com/file/d/1k6ZL_ABeOml0GyIldWagP7erT54GoE9K
 
 可以看到 已阻止“Mumble”以保护 Mac。
 
-选 “仍要打开”。
+选 “仍要打开”。然后再打开 Mumble 程序应该就可以用了。
 
 ![image](https://github.com/user-attachments/assets/6cdf8120-721a-467b-b870-f4d9f4982cf8)
 
+再选一次 “仍要打开”。
+
+![image](https://github.com/user-attachments/assets/9e4494b3-403e-4e6b-ac49-0967d95cad9b)
+
+输入管理员密码。
+
+![image](https://github.com/user-attachments/assets/8bf8047c-2a29-4b48-b8e4-ccde8c05e8e1)
+
+### 3、有关按键说话
+
+Mumble 启动时，如果见到以下窗口应该选 “打开系统设置”
+
+![image](https://github.com/user-attachments/assets/80d93416-7038-403b-9230-c930f507b5bf)
+
+允许 Mumble 控制电脑。
+
+![image](https://github.com/user-attachments/assets/fca68aca-f5ed-4678-9440-9e5c381aece9)
+
+如果没有提示窗口，可以手工打开 系统设置  — 隐私与安全性 — 辅助功能 。
+
+如果从新安装了 Mumble，建议把原来的 Mumble 从辅助功能里删除(点减号），再从新加一次（点加号）。
+
+
+从新运行 Mumble ，运行一下 音频向导 ，就可以加上按键说话的快捷键。
+
+![image](https://github.com/user-attachments/assets/4853a390-f3ef-463f-8fa1-d4412a74c303)
 
