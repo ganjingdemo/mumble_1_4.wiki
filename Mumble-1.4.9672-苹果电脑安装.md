@@ -59,7 +59,9 @@ Mumble 启动时，如果见到以下窗口应该选 “打开系统设置”
 
 如果没有提示窗口，可以手工打开 系统设置  — 隐私与安全性 — 辅助功能 。
 
-如果从新安装了 Mumble，建议把原来的 Mumble 从辅助功能里删除(选中 Mumble 后点减号），再从新加一次（点加号）。
+如果从新安装了 Mumble，建议把原来的 Mumble 从辅助功能里删除(选中 Mumble 后点减号），再从新加一次（点加号，找到 Mumble 程序后点 打开）。
+
+![image](https://github.com/user-attachments/assets/5d09adaf-7858-4ee4-b219-5e8d5be9cc6a)
 
 
 从新运行 Mumble ，运行一下 音频向导 ，就可以加上按键说话的快捷键。
