@@ -24,7 +24,8 @@ https://github.com/ganjingdemo/mumble_1_4/releases/tag/142.87.30
 
 ## 5、修复有时频道会自动展开造成自己的名字上下跳动的问题。
 
-![image](https://github.com/user-attachments/assets/e22319eb-cacf-4932-b3a5-fd5e9cab619e)
+![image](https://github.com/user-attachments/assets/9cedab80-f409-474a-9069-04724c7b504c)
 
+当展频道的选项是“仅有用户时”， 如果有用户新加入一个频道，Mumble 1.4.287 会自动展开那个频道，这样会把自己的用户名字往后推，不容易找到。版本 142.87.30 修复了这个问题。
 
 
