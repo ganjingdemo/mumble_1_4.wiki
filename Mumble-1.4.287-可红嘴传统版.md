@@ -18,14 +18,15 @@ https://github.com/ganjingdemo/mumble_1_4/releases/tag/142.87.30
 ## 3、支持更多的主题 (SimHei以及 Semibold 可以使界面的字体更清晰）：
 ![image](https://github.com/user-attachments/assets/161ed63f-f7c7-4134-9395-3a35553c6c93)
 
-## 4、支持自动保存频道的消息
-这个功能默认是关闭的。要开启的话，需要在 mumble.exe 运行目录下新建一个名字为 mubmle.exe.enable_log 的文件或者目录
-日志会放在 %APPDATA%\Mumble\log （如果不是安装版本的，日志会存在当前目录）。
-
-## 5、修复有时频道会自动展开造成自己的名字上下跳动的问题。
+## 4、修复有时频道会自动展开造成自己的名字上下跳动的问题。
 
 ![image](https://github.com/user-attachments/assets/9cedab80-f409-474a-9069-04724c7b504c)
 
 当展频道的选项是“仅有用户时”， 如果有用户新加入一个频道，Mumble 1.4.287 会自动展开那个频道，这样会把自己的用户名字往后推，不容易找到。版本 142.87.30 修复了这个问题。
 
+## 5、支持自动保存频道的消息
+这个功能默认是关闭的。要开启的话，需要在 mumble.exe 运行目录下新建一个名字为 mubmle.exe.enable_log 的文件或者目录
+日志会放在 %APPDATA%\Mumble\log （如果不是安装版本的，日志会存在当前目录）。
+
+![image](https://github.com/user-attachments/assets/5389e525-0770-4a50-8a02-a0dd7e5be3ac)
 
