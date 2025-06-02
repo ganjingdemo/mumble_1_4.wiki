@@ -7,7 +7,7 @@ https://github.com/ganjingdemo/mumble_1_4/releases/tag/142.87.30
 
 英文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.30/mumble_client-142.87.30-x64-en-US.msi
 
-## 1、增加了正体中文的翻译:
+## 1、提供更多的正体中文的翻译:
 
 ![image](https://github.com/user-attachments/assets/fd9f55de-6212-45be-81d1-6d4c7006a226)
 ![image](https://github.com/user-attachments/assets/9c8861f1-f162-40bb-828d-3ae5b9eef483)
