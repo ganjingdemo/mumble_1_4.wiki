@@ -1,0 +1,30 @@
+下载地址：
+https://github.com/ganjingdemo/mumble_1_4/releases/tag/142.87.28
+
+正体中文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.28/mumble_client-142.87.28-x64-zh-TW.msi
+
+简体中文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.28/mumble_client-142.87.28-x64-zh-CN.msi
+
+英文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.28/mumble_client-142.87.28-x64-en-US.msi
+
+## 1、增加了正体中文的翻译:
+
+![image](https://github.com/user-attachments/assets/fd9f55de-6212-45be-81d1-6d4c7006a226)
+![image](https://github.com/user-attachments/assets/9c8861f1-f162-40bb-828d-3ae5b9eef483)
+
+## 2、支持传统的红嘴:
+![image](https://github.com/user-attachments/assets/19221195-c845-477c-9b01-1658e641bdda)
+
+## 3、支持更多的主题 (SimHei以及 Semibold 可以使界面的字体更清晰）：
+![image](https://github.com/user-attachments/assets/161ed63f-f7c7-4134-9395-3a35553c6c93)
+
+## 4、支持自动保存频道的消息
+这个功能默认是关闭的。要开启的话，需要在 mumble.exe 运行目录下新建一个名字为 mubmle.exe.enable_log 的文件或者目录
+日志会放在 %APPDATA%\Mumble\log （如果不是安装版本的，日志会存在当前目录）。
+
+## 5、修复有时频道会自动展开造成自己的名字上下跳动的问题。
+
+![image](https://github.com/user-attachments/assets/e22319eb-cacf-4932-b3a5-fd5e9cab619e)
+
+
+
