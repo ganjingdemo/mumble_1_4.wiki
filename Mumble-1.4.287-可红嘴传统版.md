@@ -1,11 +1,11 @@
 下载地址：
-https://github.com/ganjingdemo/mumble_1_4/releases/tag/142.87.28
+https://github.com/ganjingdemo/mumble_1_4/releases/tag/142.87.30
 
-正体中文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.28/mumble_client-142.87.28-x64-zh-TW.msi
+正体中文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.30/mumble_client-142.87.30-x64-zh-TW.msi
 
-简体中文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.28/mumble_client-142.87.28-x64-zh-CN.msi
+简体中文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.30/mumble_client-142.87.30-x64-zh-CN.msi
 
-英文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.28/mumble_client-142.87.28-x64-en-US.msi
+英文：https://github.com/ganjingdemo/mumble_1_4/releases/download/142.87.30/mumble_client-142.87.30-x64-en-US.msi
 
 ## 1、增加了正体中文的翻译:
 
