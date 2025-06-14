@@ -1,3 +1,5 @@
+切换证书可以通过备份当前证书并导入或者生成一个新的证书来实现。但步骤较多。
+
 ![image](https://github.com/user-attachments/assets/588fdeb5-2fc7-4ff9-a7ee-1c2d5c75e5a2)
 
 先读取证书，然后打开数据目录，然后改证书名 mumble_cer.tmp --> mumble_cer1.dat
