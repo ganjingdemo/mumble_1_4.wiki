@@ -1,0 +1,9 @@
+![image](https://github.com/user-attachments/assets/588fdeb5-2fc7-4ff9-a7ee-1c2d5c75e5a2)
+
+先读取证书，然后打开数据目录，然后改证书名 mumble_cer.tmp --> mumble_cer1.dat
+
+再导入另一个证书（或者新建一个证书），然后再读取证书，然后打开数据目录，然后改证书名 mumble_cer.tmp --> mumble_cer2.dat
+
+这样就可以切换两个证书了。读取证书和切换证书都必须在 Mumble 关闭时才可以操作。
+
+https://drive.google.com/drive/folders/1WJ1wvpqYEdVTU-B-MHBgvlF862PkZKbE
