@@ -6,4 +6,6 @@
 
 这样就可以切换两个证书了。读取证书和切换证书都必须在 Mumble 关闭时才可以操作。
 
+对于认证过的用户来说，切换不同的证书可以得到不同的 Mumble 登录名。
+
 https://drive.google.com/drive/folders/1WJ1wvpqYEdVTU-B-MHBgvlF862PkZKbE
