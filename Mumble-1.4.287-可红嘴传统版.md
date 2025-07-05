@@ -34,6 +34,15 @@ https://github.com/ganjingdemo/mumble_1_4/releases/tag/1.4.318
 
 （2）把在自己之前的频道折叠起来（除了自己所在的频道以及上级频道）
 
+折叠频道的方法：点击频道前面的向下的箭头，箭头会变成向右，表示频道已经折叠了。
+
+![image](https://github.com/user-attachments/assets/f4f70bfd-23ae-413e-8e09-4ad02d9f5e23)
+
+展开频道的方法：点击频道前面的向右的箭头，箭头会变成向下，表示频道已经展开了。
+
+![image](https://github.com/user-attachments/assets/a6500864-b336-450e-8438-681a297a766f)
+
+
 （3）不要选“用户显示在频道上方”。
 
 ![image](https://github.com/user-attachments/assets/1c40d27d-2b9e-444a-b8b8-b37cbae5a13a)
