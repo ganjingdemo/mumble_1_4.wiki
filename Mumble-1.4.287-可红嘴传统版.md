@@ -42,6 +42,7 @@ https://github.com/ganjingdemo/mumble_1_4/releases/tag/1.4.318
 
 ![image](https://github.com/user-attachments/assets/a6500864-b336-450e-8438-681a297a766f)
 
+特别是那种人多的频道，如果你不在里面的话，折叠起来可以防止自己用户名的上下跳动。折叠时，优先折叠最上层的频道（除了自己所在的频道以及上级频道），这样要折叠的次数最少。
 
 （3）不要选“用户显示在频道上方”。
 
