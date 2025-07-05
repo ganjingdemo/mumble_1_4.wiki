@@ -19,6 +19,8 @@ https://github.com/ganjingdemo/mumble_1_4/releases/tag/1.4.318
 ## 2、支持传统的红嘴:
 ![image](https://github.com/user-attachments/assets/19221195-c845-477c-9b01-1658e641bdda)
 
+布景主题设为 “Classic - Lite” 就可以有传统的红嘴。
+
 ## 3、支持更多的主题 (SimHei以及 Semibold 可以使界面的字体更清晰）：
 ![image](https://github.com/user-attachments/assets/161ed63f-f7c7-4134-9395-3a35553c6c93)
 
