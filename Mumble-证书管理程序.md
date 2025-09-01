@@ -14,4 +14,4 @@
 
 下载地址：https://drive.google.com/drive/folders/1WJ1wvpqYEdVTU-B-MHBgvlF862PkZKbE
 
-直接下载地址： https://drive.google.com/file/d/1sI4rwj70OaeUrmSgZxsoKrUS6lLHW_zH
+直接下载地址（64位）： https://drive.google.com/file/d/1sI4rwj70OaeUrmSgZxsoKrUS6lLHW_zH
