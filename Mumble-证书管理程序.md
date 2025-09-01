@@ -13,3 +13,5 @@
 对于认证过的用户来说，切换不同的证书可以得到不同的 Mumble 登录名。
 
 下载地址：https://drive.google.com/drive/folders/1WJ1wvpqYEdVTU-B-MHBgvlF862PkZKbE
+
+直接下载地址： https://drive.google.com/file/d/1sI4rwj70OaeUrmSgZxsoKrUS6lLHW_zH
