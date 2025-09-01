@@ -27,6 +27,8 @@
 
 USB-A （大的扁口）或者 USB-C （小的扁口）接口的都可以（看你的电脑有哪一种接口。一般的电脑两种接口都有，新的苹果电脑有的只有 USB-C 接口的）。
 
+用几年后套在耳机外面海绵可能要换一下。
+
 以下是带麦克风耳机的图片：
 
 <img width="321" height="412" alt="image" src="https://github.com/user-attachments/assets/fda15942-8389-481d-bf55-e76a37a0652d" />
