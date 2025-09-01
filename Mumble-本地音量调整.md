@@ -33,4 +33,13 @@ USB-A （大的扁口）或者 USB-C （小的扁口）接口的都可以（看�
 
 <img width="321" height="412" alt="image" src="https://github.com/user-attachments/assets/fda15942-8389-481d-bf55-e76a37a0652d" />
 
+如果要换套在耳机外面的海绵，也可以从网上买到。
+
+比如搜索 earpads plantronics c3220： https://www.google.com/search?q=earpads+plantronics+c3220&sourceid=chrome&ie=UTF-8
+
+套在耳机外面的海绵的图片：
+
+<img width="386" height="233" alt="image" src="https://github.com/user-attachments/assets/31f66613-48ea-407c-8422-39962efa3a7d" />
+
+
 
