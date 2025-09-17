@@ -23,3 +23,8 @@
 
 ### 2、找到 201-1 ，快速点两下
 如果 201-1 还看不到，可以参考在 （一）中的步骤。
+
+
+这里用的版本是 https://github.com/ganjingdemo/mumble_1_4/wiki/Mumble-1.4.318-%E5%8F%AF%E7%BA%A2%E5%98%B4%E4%BC%A0%E7%BB%9F%E7%89%88
+
+用其它版本的设置也类似。
