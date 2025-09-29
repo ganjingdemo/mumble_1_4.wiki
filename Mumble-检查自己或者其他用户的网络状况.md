@@ -7,4 +7,11 @@
 
 <img width="397" height="572" alt="image" src="https://github.com/user-attachments/assets/9e462570-64a1-4eb9-8247-7cf91d3eac20" />
 
+看别的用户的网络状态：
+
+<img width="421" height="476" alt="image" src="https://github.com/user-attachments/assets/74fd97c8-1914-4b64-abcd-754386ac68c5" />
+
+如果看不到统计信息，可能对方是用 TCP 模式连的，用 TCP 模式连的音质可能会受到影响。
+
+
 
